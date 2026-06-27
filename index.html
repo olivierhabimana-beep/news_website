@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>News Website</title>
+  <meta name="description" content="A responsive, accessible news homepage." />
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">DailyPulse</h1>
+      <div class="header-controls">
+        <nav class="categories" aria-label="News categories">
+          <button class="category active" data-category="all">All</button>
+          <button class="category" data-category="world">World</button>
+          <button class="category" data-category="business">Business</button>
+          <button class="category" data-category="tech">Tech</button>
+          <button class="category" data-category="culture">Culture</button>
+        </nav>
+        <label class="search" for="search-input">
+          <input id="search-input" type="search" placeholder="Search stories..." aria-label="Search stories">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <article class="hero-article">
+        <div class="hero-media" role="img" aria-label="City skyline at sunset"></div>
+        <div class="hero-content">
+          <h2 id="hero-title">Global Markets Rally as Tensions Ease</h2>
+          <p class="byline">By Alex Morgan — Business • 2h ago</p>
+          <p class="lede">Stocks climbed across major exchanges today after diplomatic talks signaled a thawing in relations between key trading partners.</p>
+          <a class="read-more" href="#">Read more →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="top-stories" aria-labelledby="top-stories-heading">
+      <h3 id="top-stories-heading">Top Stories</h3>
+      <div class="stories-grid" id="stories-grid">
+        <article class="card" data-category="world">
+          <img src="https://via.placeholder.com/400x240" alt="Protesters in the city">
+          <h4 class="card-title">Peace Talks Continue Amid Protests</h4>
+          <p class="card-meta">World • 3h ago</p>
+          <p class="card-excerpt">Delegates met late into the night to negotiate a new framework aimed at de-escalation.</p>
+        </article>
+
+        <article class="card" data-category="business">
+          <img src="https://via.placeholder.com/400x240" alt="Stock market graph">
+          <h4 class="card-title">Tech IPOs Lead Market Gains</h4>
+          <p class="card-meta">Business • 1h ago</p>
+          <p class="card-excerpt">A surge in technology initial public offerings helped buoy investor confidence.</p>
+        </article>
+
+        <article class="card" data-category="tech">
+          <img src="https://via.placeholder.com/400x240" alt="Person holding smartphone">
+          <h4 class="card-title">New Smartphone Tech Promises Longer Battery Life</h4>
+          <p class="card-meta">Tech • 4h ago</p>
+          <p class="card-excerpt">Manufacturers showcased breakthroughs that could change daily device usage.</p>
+        </article>
+
+        <article class="card" data-category="culture">
+          <img src="https://via.placeholder.com/400x240" alt="Artist painting mural">
+          <h4 class="card-title">City Mural Festival Draws International Artists</h4>
+          <p class="card-meta">Culture • 6h ago</p>
+          <p class="card-excerpt">Vibrant works transformed downtown walls into open-air galleries this weekend.</p>
+        </article>
+
+        <article class="card" data-category="business">
+          <img src="https://via.placeholder.com/400x240" alt="People in meeting">
+          <h4 class="card-title">Startups Pivot Toward Sustainability</h4>
+          <p class="card-meta">Business • 8h ago</p>
+          <p class="card-excerpt">Founders reported shifting strategies to focus on long-term environmental value.</p>
+        </article>
+
+        <article class="card" data-category="world">
+          <img src="https://via.placeholder.com/400x240" alt="Aid workers distributing supplies">
+          <h4 class="card-title">Humanitarian Aid Reaches Remote Regions</h4>
+          <p class="card-meta">World • 10h ago</p>
+          <p class="card-excerpt">Air drops and convoys have begun delivering essential supplies to isolated communities.</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> DailyPulse. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
